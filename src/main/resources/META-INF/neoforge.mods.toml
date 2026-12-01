@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="speakit"
+version="1.3.5"
+displayName="Speakit"
+logoFile="assets/speakit/icon.png"
+authors="Remake de SayIt (creador original: SpicesFire)"
+description='''Speakit es un remake de SayIt del creador SpicesFire. Simplificado para jugar en servidor con amigos en NeoForge 1.21.1.'''
+
+[[mixins]]
+config="speakit.mixins.json"
+
+[[dependencies.speakit]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.251,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.speakit]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
