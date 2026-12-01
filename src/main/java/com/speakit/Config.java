@@ -277,6 +277,7 @@ public final class Config {
          this.customVersion = 4;
       }
       this.paused = false;
+      this.randomLanguage = true;
    }
 
    public static synchronized void save(Config c) {

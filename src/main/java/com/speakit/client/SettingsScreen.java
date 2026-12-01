@@ -28,7 +28,7 @@ public class SettingsScreen extends Screen {
       Config c = Config.get();
       int w = 240;
       int x = this.width / 2 - w / 2;
-      int y = Math.max(40, this.height / 2 - 58);
+      int y = Math.max(40, this.height / 2 - 44);
 
       this.addRenderableWidget(
          Button.builder(
@@ -42,28 +42,12 @@ public class SettingsScreen extends Screen {
             .build()
       );
 
-      this.addRenderableWidget(new PrecisionSlider(x, y + 38, w, 20, c.passScore));
-
-      this.addRenderableWidget(
-         Button.builder(randomLabel(c.randomLanguage), b -> {
-            c.randomLanguage = !c.randomLanguage;
-            Config.save(c);
-            b.setMessage(randomLabel(c.randomLanguage));
-         }).bounds(x, y + 66, w, 20).build()
-      );
+      this.addRenderableWidget(new PrecisionSlider(x, y + 40, w, 20, c.passScore));
 
       this.addRenderableWidget(
          Button.builder(CommonComponents.GUI_DONE, b -> this.onClose())
-            .bounds(this.width / 2 - 75, y + 102, 150, 20)
+            .bounds(this.width / 2 - 75, y + 72, 150, 20)
             .build()
-      );
-   }
-
-   private static Component randomLabel(boolean on) {
-      return Component.translatableWithFallback(
-         "speakit.settings.random_simple",
-         "Idioma aleatorio: %s",
-         on ? CommonComponents.OPTION_ON : CommonComponents.OPTION_OFF
       );
    }
 
@@ -95,15 +79,15 @@ public class SettingsScreen extends Screen {
       int cx = this.width / 2;
       int w = 260;
       int x = cx - w / 2;
-      int y = Math.max(40, this.height / 2 - 58);
-      ClientCompat.fill(g, x - 12, y - 30, x + w + 12, y + 146, -1609560040);
+      int y = Math.max(40, this.height / 2 - 44);
+      ClientCompat.fill(g, x - 12, y - 30, x + w + 12, y + 116, -1609560040);
    }
 
    @Override
    public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
       super.render(g, mouseX, mouseY, partialTick);
       int cx = this.width / 2;
-      int y = Math.max(40, this.height / 2 - 58);
+      int y = Math.max(40, this.height / 2 - 44);
 
       ClientCompat.centered(g, this.font, this.title.getString(), cx, y - 20, -14006);
 
@@ -111,7 +95,7 @@ public class SettingsScreen extends Screen {
       ClientCompat.centered(g, this.font, micLine, cx, y + 24, -4671288);
 
       Component remake = Component.translatableWithFallback("speakit.settings.remake", "Speakit es un remake de SayIt, del creador SpicesFire");
-      ClientCompat.centered(g, this.font, remake.getString(), cx, y + 130, -6645078);
+      ClientCompat.centered(g, this.font, remake.getString(), cx, y + 100, -6645078);
    }
 
    private static final class PrecisionSlider extends AbstractSliderButton {

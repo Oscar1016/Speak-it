@@ -36,7 +36,6 @@
    - Pulsando **`U`** se abre la pantalla de ajustes con únicamente:
      - **Detectar micrófono**: lista todos los micrófonos detectados (OpenAL + JavaSound) con barra de sonido en vivo y botón para volver a detectar.
      - **Precisión de la voz (`30%` – `100%`)**: deslizador independiente para cada jugador sin necesitar permisos de operador.
-     - **Idioma aleatorio (`SÍ` / `NO`)**.
    - Incluye en pantalla el crédito: *"Speakit es un remake de SayIt, del creador SpicesFire"*.
 
 ---
@@ -45,7 +44,7 @@
 
 | Tecla | Acción |
 |---|---|
-| `U` | Abrir Ajustes (**Detectar micrófono**, **Precisión de la voz**, **Idioma aleatorio**) |
+| `U` | Abrir Ajustes (**Detectar micrófono** y **Precisión de la voz**) |
 | `I` | Volver a escuchar la pronunciación del objeto |
 | `K` | Escuchar la pronunciación más despacio |
 
