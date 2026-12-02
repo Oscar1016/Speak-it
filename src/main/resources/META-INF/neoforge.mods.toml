@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="speakit"
+version="1.3.5"
+displayName="Speakit + lifeoptimicer"
+logoFile="assets/speakit/icon.png"
+authors="Oscar1016"
+description='''Speakit + lifeoptimicer para Minecraft 1.21.1 (NeoForge).'''
+
+[[mixins]]
+config="speakit.mixins.json"
+
+[[dependencies.speakit]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.251,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.speakit]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
